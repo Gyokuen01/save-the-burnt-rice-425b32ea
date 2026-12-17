@@ -16,7 +16,8 @@ python3 main.py
 ```
 
 It prints the single rescue line and asserts it stays within the
-280-character limit. Standard library only, no dependencies, no input.
+280-character limit. Standard library only, no dependencies, no input,
+deterministic output on every run.
 
 ## Why it works
 
